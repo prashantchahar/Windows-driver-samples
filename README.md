@@ -37,6 +37,15 @@ If you're writing your first driver, use these exercises to get started. Each ex
 
 [Write a KMDF driver based on a template](https://go.microsoft.com/fwlink/p/?LinkId=524494 "Write a KMDF driver based on a template")
 
+### Replicate the CI/CD in this repo
+This repo has gated merges and if you are looking to build something similar to this the please refere blog by Prashant Chahar
+[Building Windows Driver Projects with CI and CD](https://techcommunity.microsoft.com/blog/windowsdriverdev/building-windows-driver-projects-with-ci-and-cd/4379200)
+To cite this work:-
+
+**Chahar, P. (2026). _Building Windows Driver Projects with CI/CD: Practical Patterns and Enterprise Lessons_. Technical Report.**  
+DOI: https://doi.org/10.5281/zenodo.18227119
+
+
 # Microsoft Code of Conduct
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 
